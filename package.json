@@ -1,0 +1,14 @@
+{
+  "name": "shopez-root",
+  "version": "1.0.0",
+  "description": "ShopEZ Monorepo Root",
+  "scripts": {
+    "install-all": "npm install && npm install --prefix client && npm install --prefix server",
+    "server": "npm run start --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

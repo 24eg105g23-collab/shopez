@@ -1,0 +1,149 @@
+[
+  {
+    "id": "prod_1",
+    "name": "EZ-Sound Pro Wireless Headphones",
+    "description": "Experience acoustic perfection with active noise cancellation, 40-hour battery life, and plush memory foam earcups.",
+    "price": 199.99,
+    "category": "Electronics",
+    "image": "headphones",
+    "rating": 4.6,
+    "discount": 15,
+    "stock": 12,
+    "reviews": [
+      {
+        "id": "rev_1",
+        "user": "Alice Smith",
+        "rating": 5,
+        "comment": "Absolutely incredible sound quality. The noise cancelling is top-tier!",
+        "date": "2026-06-10"
+      },
+      {
+        "id": "rev_2",
+        "user": "Bob Jones",
+        "rating": 4,
+        "comment": "Very comfortable for long hours, though the bass could be slightly punchier.",
+        "date": "2026-06-12"
+      }
+    ]
+  },
+  {
+    "id": "prod_2",
+    "name": "EZ-View 4K Smart Projector",
+    "description": "Turn any wall into a cinema. Features 2000 ANSI lumens, HDR10, auto-focus, and built-in streaming apps.",
+    "price": 499.99,
+    "category": "Electronics",
+    "image": "projector",
+    "rating": 4.8,
+    "discount": 20,
+    "stock": 5,
+    "reviews": [
+      {
+        "id": "rev_3",
+        "user": "Charlie Brown",
+        "rating": 5,
+        "comment": "Bright enough even during the daytime. Best purchase of the year!",
+        "date": "2026-06-08"
+      }
+    ]
+  },
+  {
+    "id": "prod_3",
+    "name": "Minimalist Leather Backpack",
+    "description": "Crafted from full-grain water-resistant leather. Features a padded 16-inch laptop sleeve and hidden anti-theft pockets.",
+    "price": 79.99,
+    "category": "Fashion",
+    "image": "backpack",
+    "rating": 4.3,
+    "discount": 10,
+    "stock": 25,
+    "reviews": [
+      {
+        "id": "rev_4",
+        "user": "Diana Prince",
+        "rating": 4,
+        "comment": "Sleek look and fits my work setup perfectly. Wish it had water bottle side pockets.",
+        "date": "2026-06-14"
+      }
+    ]
+  },
+  {
+    "id": "prod_4",
+    "name": "All-Weather Active Windbreaker",
+    "description": "Ultra-lightweight, packable shell made of recycled nylon. Windproof and DWR-coated to keep you dry in light rain.",
+    "price": 59.99,
+    "category": "Fashion",
+    "image": "windbreaker",
+    "rating": 4.5,
+    "discount": 0,
+    "stock": 30,
+    "reviews": [
+      {
+        "id": "rev_5",
+        "user": "Ethan Hunt",
+        "rating": 5,
+        "comment": "Extremely light and packs down to the size of an apple. Perfect for hikes.",
+        "date": "2026-06-05"
+      }
+    ]
+  },
+  {
+    "id": "prod_5",
+    "name": "Ergonomic Memory Foam Pillow",
+    "description": "Contoured cervical pillow designed to align your spine. Features a double-sided cover with a cool-to-touch gel layer.",
+    "price": 45.00,
+    "category": "Home",
+    "image": "pillow",
+    "rating": 4.4,
+    "discount": 5,
+    "stock": 50,
+    "reviews": [
+      {
+        "id": "rev_6",
+        "user": "Fiona Gallagher",
+        "rating": 4,
+        "comment": "My neck pain is completely gone after using this for a week. Highly recommend.",
+        "date": "2026-06-11"
+      }
+    ]
+  },
+  {
+    "id": "prod_6",
+    "name": "Smart Ambient LED Table Lamp",
+    "description": "Create the perfect mood with 16 million colors, automated schedules, and smart home integration (Alexa/Google Home).",
+    "price": 34.99,
+    "category": "Home",
+    "image": "lamp",
+    "rating": 4.7,
+    "discount": 12,
+    "stock": 18,
+    "reviews": [
+      {
+        "id": "rev_7",
+        "user": "George Clark",
+        "rating": 5,
+        "comment": "The sleep timer feature is wonderful. Colors are vibrant and app is very responsive.",
+        "date": "2026-06-13"
+      }
+    ]
+  },
+  {
+    "id": "prod_7",
+    "name": "Creative Coding with JavaScript",
+    "description": "Unlock your potential as a web artist. Master animations, interactive canvas elements, and advanced CSS transitions.",
+    "price": 29.99,
+    "category": "Books",
+    "image": "book",
+    "rating": 4.9,
+    "discount": 0,
+    "stock": 15,
+    "reviews": [
+      {
+        "id": "rev_8",
+        "user": "Hannah Abbott",
+        "rating": 5,
+        "comment": "The best book on frontend aesthetics I have ever read. Truly inspires creativity.",
+        "date": "2026-06-15"
+      }
+    ]
+  }
+]
